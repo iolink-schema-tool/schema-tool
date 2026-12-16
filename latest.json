@@ -1,10 +1,10 @@
 {
-  "version": "V23",
+  "version": "V24",
   "date": "2026-12-16",
   "items": [
-    "Check for updates link under the title, next to What's new: shows Checking... / Up to date / the update message"
+    "Test update: checks the automatic update again (no other changes)"
   ],
-  "zip": "https://raw.githubusercontent.com/iolink-schema-tool/schema-tool/main/releases/IO-Link_Schema_Tool_V23.zip",
-  "sha256": "63a90b2ccf67dfadf58f01424680f8a3837bf102f0d4b810f048c5ded575c0db",
-  "page": "https://github.com/iolink-schema-tool/schema-tool/raw/main/releases/IO-Link_Schema_Tool_V23.zip"
+  "zip": "https://raw.githubusercontent.com/iolink-schema-tool/schema-tool/main/releases/IO-Link_Schema_Tool_V24.zip",
+  "sha256": "449911d6c5551239ffb53fdf02393f60abb565cacac233ff9aee1f36a83d1f81",
+  "page": "https://github.com/iolink-schema-tool/schema-tool/raw/main/releases/IO-Link_Schema_Tool_V24.zip"
 }
