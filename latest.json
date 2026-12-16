@@ -1,11 +1,10 @@
 {
-  "version": "V22",
+  "version": "V23",
   "date": "2026-12-16",
   "items": [
-    "The tool now checks for a new version at start and every minute",
-    "Later hides the message until the next version or the next start; Check for updates always shows it"
+    "Check for updates link under the title, next to What's new: shows Checking... / Up to date / the update message"
   ],
-  "zip": "https://raw.githubusercontent.com/iolink-schema-tool/schema-tool/main/releases/IO-Link_Schema_Tool_V22.zip",
-  "sha256": "000ca651b7a9bfdc9bf6fe572f9f7ff3b6c9f4ca8fcc91dcbba328b054c39b5e",
-  "page": "https://github.com/iolink-schema-tool/schema-tool/raw/main/releases/IO-Link_Schema_Tool_V22.zip"
+  "zip": "https://raw.githubusercontent.com/iolink-schema-tool/schema-tool/main/releases/IO-Link_Schema_Tool_V23.zip",
+  "sha256": "63a90b2ccf67dfadf58f01424680f8a3837bf102f0d4b810f048c5ded575c0db",
+  "page": "https://github.com/iolink-schema-tool/schema-tool/raw/main/releases/IO-Link_Schema_Tool_V23.zip"
 }
