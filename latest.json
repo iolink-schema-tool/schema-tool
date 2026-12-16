@@ -1,10 +1,11 @@
 {
-  "version": "V21",
+  "version": "V22",
   "date": "2026-12-16",
   "items": [
-    "Test update: checks that Update now installs a new version and restarts the tool (no other changes)"
+    "The tool now checks for a new version at start and every minute",
+    "Later hides the message until the next version or the next start; Check for updates always shows it"
   ],
-  "zip": "https://raw.githubusercontent.com/iolink-schema-tool/schema-tool/main/releases/IO-Link_Schema_Tool_V21.zip",
-  "sha256": "6171aa61dc378cf857beee75f642bc3c4428e1f3d075d5c54f9777d1bb555256",
-  "page": "https://github.com/iolink-schema-tool/schema-tool/raw/main/releases/IO-Link_Schema_Tool_V21.zip"
+  "zip": "https://raw.githubusercontent.com/iolink-schema-tool/schema-tool/main/releases/IO-Link_Schema_Tool_V22.zip",
+  "sha256": "000ca651b7a9bfdc9bf6fe572f9f7ff3b6c9f4ca8fcc91dcbba328b054c39b5e",
+  "page": "https://github.com/iolink-schema-tool/schema-tool/raw/main/releases/IO-Link_Schema_Tool_V22.zip"
 }
