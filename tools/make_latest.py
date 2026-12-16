@@ -17,9 +17,9 @@ out = {
     "version": ver,
     "date": date,
     "items": items,
-    "zip": f"https://github.com/{REPO}/releases/download/{ver}/{asset}",
+    "zip": f"https://raw.githubusercontent.com/{REPO}/main/releases/{asset}",
     "sha256": sha,
-    "page": f"https://github.com/{REPO}/releases/tag/{ver}",
+    "page": f"https://github.com/{REPO}/raw/main/releases/{asset}",
 }
 open("latest.json", "w", encoding="utf-8").write(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
 print(json.dumps(out, indent=2, ensure_ascii=False))

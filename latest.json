@@ -1,0 +1,13 @@
+{
+  "version": "V20",
+  "date": "2026-12-16",
+  "items": [
+    "Updates: when a new version is published, a message appears in the middle of the screen with what's new and an Update button",
+    "Update installs the new version and restarts the tool by itself; your schemas (Projects), photos (IMG) and My parts are not touched",
+    "Without the desktop shortcut (HTML opened directly) the message offers a Download button instead",
+    "Check for updates: button in the What's new window"
+  ],
+  "zip": "https://raw.githubusercontent.com/iolink-schema-tool/schema-tool/main/releases/IO-Link_Schema_Tool_V20.zip",
+  "sha256": "cdf7f9a448680f97676964539b3feabeefa87375d5b92240de7896e464a554c4",
+  "page": "https://github.com/iolink-schema-tool/schema-tool/raw/main/releases/IO-Link_Schema_Tool_V20.zip"
+}

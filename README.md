@@ -2,7 +2,7 @@
 
 Releases and update feed for the IO-Link Schema Tool.
 
-- Download the newest version: [Releases](https://github.com/iolink-schema-tool/schema-tool/releases/latest)
+- Download: see the [releases folder](releases/) (newest version is in `latest.json`)
 - Install: extract the zip, double-click `Install.bat`.
 - From V20 on the tool checks `latest.json` in this repository and offers an **Update now** button.
 
