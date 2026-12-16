@@ -1,0 +1,22 @@
+# Publishing a new version
+
+The tool (from V20) reads `latest.json` on the `main` branch of this repository:
+`https://raw.githubusercontent.com/iolink-schema-tool/schema-tool/main/latest.json`
+
+The helper only installs a zip that
+- is a release asset of **this** repository (`https://github.com/iolink-schema-tool/schema-tool/releases/download/...`), and
+- matches the `sha256` in `latest.json`.
+
+## Steps (version Vn)
+
+1. In the HTML: set `APP_VERSION = "Vn"`, the `<title>`, the `#appVer` button text, and add a `CHANGELOG` entry at the top. Update the README.txt header.
+2. Build the zip `IO-Link_Schema_Tool_Vn.zip` with one top folder `IO-Link Schema Tool/` (forward slashes in entry names).
+3. Create a GitHub release with tag `Vn` and attach the zip.
+4. Run `python3 tools/make_latest.py IO-Link_Schema_Tool_Vn.zip Vn` and commit the new `latest.json` to `main`.
+   Commit `latest.json` **after** the release exists, otherwise tools would try to download a missing zip.
+
+## Rules that keep older versions updating
+
+- Keep the repository public and the name `iolink-schema-tool/schema-tool` (it is built into every installed copy).
+- The helper (`_system/ifm-helper.ps1`) must keep accepting `-Edge -AppUri -Root -ConfigDir -NoApp`: after an update the old helper starts the new one with these parameters.
+- Never put schemas, photos or My parts in the zip: the update copies the HTML, README.txt, Install.bat, `_system/` and `Libraries/` only.
